@@ -2,22 +2,22 @@
   "name": "app",
   "version": "0.1.0",
   "private": true,
-"engines": {
-    "npm": "6.4.1",
-    "node": "10.15.0"
+  "engines": {
+    "npm": ">=9",
+    "node": ">=22"
   },
   "dependencies": {
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.5.0",
     "@testing-library/user-event": "^7.2.1",
-    "axios": "^0.19.2",
+    "axios": "^1.22.0",
     "bootstrap": "^4.4.1",
-    "formik": "^2.1.4",
+    "formik": "^2.4.9",
     "react": "^16.13.0",
     "react-bootstrap": "^1.0.0",
     "react-dom": "^16.13.0",
     "react-router-dom": "^5.1.2",
-    "react-scripts": "3.4.0",
+    "react-scripts": "5.0.1",
     "react-toastify": "^5.5.0",
     "yup": "^0.28.3"
   },
@@ -41,5 +41,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3",
+    "node-forge": "1.4.4",
+    "property-expr": "2.0.6"
   }
 }
